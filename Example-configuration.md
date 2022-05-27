@@ -1,6 +1,6 @@
 This connector automatically generates a user schema for each Auth0 connection. For example, if the default "Username-Password-Authentication" connection is enabled, the user schema is generated with the object class "User_Username-Password-Authentication".
 
-# Simple Sample(user only)
+# Simple example (user only)
 
 Note: The following sample configuration assumes that the "Username-Password-Authentication" connection exists in Auth0.
 
@@ -177,7 +177,7 @@ Note: The following sample configuration assumes that the "Username-Password-Aut
 </resource>
 ```
 
-# Simple Sample(sms user only)
+# Simple example (sms user only)
 
 Note: The following sample configuration assumes that the "sms" connection exists in Auth0.
 
@@ -300,7 +300,7 @@ Note: The following sample configuration assumes that the "sms" connection exist
 </resource>
 ```
 
-# Complex Sample(user, role and organization)
+# Complex example (user, role and organization)
 
 Note: The following sample configuration assumes that the "Username-Password-Authentication" connection exists in Auth0.
 
